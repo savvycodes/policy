@@ -1,0 +1,24 @@
+{
+  "name": "@savvycodes/policy",
+  "version": "0.1.0",
+  "description": "A type-safe authorization framework for Node.js applications.",
+  "license": "ISC",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "clean": "rimraf dist"
+  }
+}
